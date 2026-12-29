@@ -1,0 +1,27 @@
+/* TEC MOVA design tokens. Change a value here and the whole site follows. */
+:root {
+  color-scheme: light;
+  /* Brand */
+  --sky: #43b9ec; --violet: #8b68f5; --navy: #202d50; --cloud: #f4f8fc; --white: #fff;
+  /* Tints and accessible companions, derived from the brand colours */
+  --sky-100: #d9f0fb; --sky-300: #9bdaf5; --sky-600: #2aa3d8;
+  --violet-100: #e8e1fd; --violet-700: #6541db;
+  --navy-600: #55607e; --line: #d3deea;
+  /* Status */
+  --ok: #13795a; --warn: #96590a; --bad: #bf2f4b;
+  /* Spacing, 4px base */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px; --s10: 128px;
+  /* Type */
+  --font: 'Manrope', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --h1: clamp(2.375rem, 1.4rem + 4vw, 4.25rem); --h2: clamp(1.75rem, 1.35rem + 1.6vw, 2.75rem); --h3: 1.25rem;
+  --body: 1rem; --small: .875rem;
+  /* Shape: the corner stays tight, the 1:2 slope does the talking */
+  --r: 4px; --r-l: 8px;
+  /* Layout */
+  --wrap: 1280px; --gutter: 16px; --gap: 16px;
+  /* Motion: every move travels up the 1:2 slope */
+  --ease: cubic-bezier(.2, .8, .2, 1); --fast: .16s; --move: .42s;
+}
+@media (min-width: 600px) { :root { --gutter: 24px; } }
+@media (min-width: 900px) { :root { --gutter: 40px; --gap: 24px; } }
+:root:lang(ar) { --font: 'IBM Plex Sans Arabic', 'Manrope', system-ui, sans-serif; }
